@@ -48,7 +48,7 @@ export default function Success() {
                   Zoom Meeting ID
                 </p>
                 <p className="font-mono font-bold text-primary">
-                  865 9947 2313
+                  899 8486 1526
                 </p>
               </div>
             </div>
