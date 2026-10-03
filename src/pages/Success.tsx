@@ -40,7 +40,7 @@ export default function Success() {
               <Calendar className="w-6 h-6 text-primary mb-3" />
               <h3 className="font-bold mb-1">Mark Your Calendar</h3>
               <p className="text-sm text-muted-foreground mb-2">
-                June 6th at 12PM Central Time. We recommend joining 5 minutes
+                October 4th at 4PM Central Time. We recommend joining 5 minutes
                 early.
               </p>
               <div className="bg-background border border-primary/20 p-3 rounded-lg">
